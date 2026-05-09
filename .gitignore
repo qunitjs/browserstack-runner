@@ -7,3 +7,4 @@ tests/jasmine
 tests/jasmine2
 tests/mocha
 tests/qunit
+/package-lock.json
